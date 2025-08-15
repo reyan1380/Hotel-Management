@@ -1,0 +1,47 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    background-image:url("https://img.freepik.com/free-photo/beautiful-luxury-swimming-pool_74190-2049.jpg?t=st=1712912065~exp=1712915665~hmac=46dd8e82dc8b80b51310303ac446fdc00e1f4311bbc82127bc28c7d119822ca0&w=996");
+    background-size:cover;
+    
+}
+.container {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    opacity:30px;
+    backdrop-filter:blur(10px);
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-top:110px;
+}
+.form-group {
+    margin-bottom: 20px;
+}
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+input[type="text"], select {
+    width: 100%;
+    padding: 8px;
+    background-color:transparent;
+    border-radius: 4px;
+    box-sizing: border-box;
+    border-color:rgb(70, 94, 97);
+}
+.but {
+    background-color: #007bff;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width:170px;
+}
+button:hover {
+    background-color: #0056b3;
+}

@@ -1,0 +1,258 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="hotel.css">
+        <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous" />
+        <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+        <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+        <script src="https://kit.fontawesome.com/20d625c181.js" crossorigin="anonymous"></script>
+        <style>
+          @import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+.bgcontainer{
+    background-image:url("https://img.freepik.com/free-photo/wide-angle-landscape-architectural-matrix-stunning-villa-with-swimming-pool_1409-5206.jpg?t=st=1711267451~exp=1711271051~hmac=93b39065a3c5b54d6e6e2be6d23f39d2a8e3c95428a27047a734fa681a2e57b7&w=1380");
+     background-size:cover;
+    height:100vh;
+}
+.size_reduce{
+    width:70px;
+    height:60px
+}
+.heading{
+    font-family:Roboto;
+    color:white;
+    font-size:70px;
+    color:rgb(235, 233, 241);
+}
+.main{
+    height:100vh;
+}
+.list_elements{
+    font-family:Roboto;
+    font-size:20px;
+    margin-right:9px;
+}
+.hotel_name{
+    font-family:lobster ;
+    font-size:30px;
+    margin-left:6px;
+    color:rgb(124, 164, 71);
+}
+.para{
+    font-family:Roboto;
+    font-size:20px;
+    color:white;
+    margin-top:0px;
+    
+}
+.but{
+    width:120px;
+    font-family:Roboto;
+    color:white;
+}
+.contact_but{
+    background-color:transparent;
+}
+.booking_card{
+    background-color:rgb(24, 24, 24);
+    height:150px
+}
+.grid{
+    display:grid;
+    grid-template-columns:repeat(6,1fr);
+    grid-gap:40px;
+}
+input{
+    outline:none;
+    border:none;
+    width:100%;
+}
+.book_h1{
+    font-family:serif;
+    font-size:35px;
+}
+.book_input{
+    background-color:#7fc142;
+    color:#ffff;
+    height:50px;
+}
+.book_span{
+    color:#7fc142;
+}
+.about_h1{
+    font-family:roboto;
+    font-size:30px;
+    font-weight:bold;
+    position:relative;
+}
+.about_para{
+    font-family:Roboto;
+    font-size:16px;
+}
+.counter{
+    background-color: rgb(32, 32, 35);
+    color:#ffff;
+    padding:60px;
+}
+.horizontal{
+    border-color:#ffff;
+    width:40%;
+}
+.box{
+    text-align: center;
+}
+.counter_para{
+    font-family:roboto;
+    font-size:20px;
+    margin-top:0px;
+}
+.butt{
+    background-color: #7ed82a;
+    padding:10px;
+    color:#ffff;
+    font-family:roboto;
+    border-radius:5px;
+    border-width:3px;
+    border-style:solid;
+    border-color: #ffff;
+    width:170px;
+}
+.image_size{
+    width:320px;
+    height:200px;
+}
+.room_head{
+    font-family:roboto;
+    font-size:25px;
+    font-weight:600;
+}
+.checked{
+    color:orange;
+}
+.card{
+    width:320px;
+}
+.card-wrapper{
+    display:flex;
+}
+.services{
+    position:relative;
+}
+.grid2{
+    display:grid;
+    grid-template-columns:repat(2,1fr);
+    grid-gap:30px;
+}
+.services .left{
+    padding:30px 0;
+}
+.services .box{
+    border:1px solid rgba(0,0,0,0.1);
+    text-align: center;
+    padding:20px;
+    width:20%
+    
+}
+.services .box .text{
+    padding:30px 0;
+    border:1px dashed #fff;
+}
+.services i{
+    font-size:50px;
+    color:#7fc142;
+    transition:0.5s;
+}
+.service h3{
+    font-size:20px;
+    font-weight:400;
+    margin-top:20px;
+    transition:0.5s;
+}
+.contact{
+    background-color: rgb(0, 32, 32);
+    margin-bottom:0px;
+    height:40vh;
+}
+.icon{
+    font-size: 25px;
+    color:grey;
+
+}
+.icon-back{
+    background-color:  #202b36;
+    padding-bottom: 25px;
+    width:50px;
+    height:50px;
+    padding-top:15px;
+    padding-right:20px;
+    padding-left:14px;
+    border-radius:25px;
+    margin:10px;
+}
+.logo-size{
+    width:80px;
+}
+.footer-para{
+    color: #ffff;
+    font-family: "Roboto";
+    font-weight: 500;
+    font-size: 19px;
+}
+.con{
+    font-size:19px;
+    font-family:roboto;
+    color:#ffff
+}
+.textt{
+    text-decoration: underline;
+    
+}
+.left{
+    margin-left: 86px;
+}
+        </style>
+    </head>
+    <body>
+        <div class="bgcontainer">
+        <nav class="navbar navbar-expand-lg navbar-light fixed-top text-white bg-dark">
+            <a class="navbar-brand text-white" href="#">
+                <img src="https://d1csarkz8obe9u.cloudfront.net/posterpreviews/gold-luxury-hotel-logo-design-template-93a029149b4a83e85ac134230f8f2e63_screen.jpg?ts=1660122257/ "class="size_reduce">
+                <span class="hotel_name">Crowny</span></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse text-white" id="navbarNav">
+              <ul class="navbar-nav text-white ml-auto">
+                
+                <li class="nav-item">
+                    <a class="nav-link text-white list_elements" href="/add-room">Add-rooms</a>
+                  </li>
+                <li class="nav-item">
+                  <a class="nav-link text-white list_elements" href="/deleteroom">Delete-rooms</a>
+                </li>
+              
+             
+                  <li class="nav-item">
+                    <a class="nav-link text-white list_elements" href="/checkout">Check out</a>
+                  </li>  
+                  <li class="nav-item">
+                    <a class="nav-link text-white list_elements" href='/booking-details'>Customer_details</a>
+                  </li> 
+                  <li class="nav-item">
+                    <a class="nav-link text-white list_elements" href="/logout">Logout</a>
+                  </li>
+              </ul>
+              
+              
+            </div>
+          </nav>
+          <div class="d-flex flex-column justify-content-center main">
+          <div class="ml-5">
+          <h1 class="heading">Spend Your holiday</h1>
+          <p class="para">Hotels can create unforgettable memories that last a lifetime.</p>
+          <button class="btn btn-primary mr-3 but">Read More</button>
+          <a href="#contact_section"><button class="btn btn-secondary but">Contact us</button></a>
+        </div>
+         </div>
+         </div> 
+         
